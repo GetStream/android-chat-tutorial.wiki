@@ -9,7 +9,7 @@
 # Updating [Android SDK for Stream Chat](https://github.com/GetStream/stream-chat-android) dependency
 Open the application _**build.gradle**_ script and update _**stream-chat-android**_ dependency to the newest available version:
 ```groovy
-    implementation 'com.github.GetStream:stream-chat-android:4.2.11-beta7'
+    implementation 'com.github.GetStream:stream-chat-android:4.2.11-beta8'
 ```
 Updated dependency requires one more change - add _**META-INF/*.kotlin_module**_ exclusion to _**packagingOptions**_:
 ```groovy
