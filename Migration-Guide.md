@@ -9,7 +9,7 @@
 # Updating [Android SDK for Stream Chat](https://github.com/GetStream/stream-chat-android) dependency
 Open the application _**build.gradle**_ script and update _**stream-chat-android**_ dependency to the newest available version:
 ```groovy
-    implementation 'com.github.GetStream:stream-chat-android:4.2.11-beta8'
+    implementation 'com.github.GetStream:stream-chat-android:4.2.11-beta11'
 ```
 Updated dependency requires one more change - add _**META-INF/*.kotlin_module**_ exclusion to _**packagingOptions**_:
 ```groovy
@@ -53,10 +53,9 @@ You can set current user by calling _setUser()_ method on _**Chat**_ instance. M
         )
 ```
 # Chat logger
-_**ChatLogger**_ exposes _instance_ field which might be used to set and configure logs across SDK:
+_**ChatLogger**_ exposes _Builder_ which might be used to set and configure logs across SDK:
 ```kotlin
-        ChatLogger.instance =
-            ChatLogger.Builder(ChatLogger.Config(level = ChatLogLevel.ALL, handler = null)).build()
+         ChatLogger.Builder(ChatLogger.Config(level = ChatLogLevel.ALL, handler = null)).build()
 ```
 It's worth to notice that the second **_ChatLogger.Builder_** parameter - _**ChatLoggerHandler**_ is optional and allows you to perform some actions after reporting logs. By default, _**ChatLogger**_ is initialized with a silent logger which will skip all logs.
 
